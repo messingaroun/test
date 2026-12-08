@@ -5,6 +5,7 @@ card-image: img/muller_cabinet.jpg
 on-arrival: last_cabinet_action = 1
 view-if: spd_in_government == 1 and (month > 5 or year > 1928)
 new-page: true 
+
 = Cabinet
 
 With the SPD in government, we can direct the affairs of the national government.
